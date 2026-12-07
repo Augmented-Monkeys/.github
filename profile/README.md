@@ -1,5 +1,6 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Augmented-Monkeys/.github/main/profile/assets/mascot-illustrated.webp" alt="Augmented Monkeys illustrated mascot" width="160" /></p>
-<p align="center"><img src="https://raw.githubusercontent.com/Augmented-Monkeys/.github/main/profile/assets/logo.svg" alt="Augmented Monkeys Studios" width="420" /></p>
+<p align="center">
+  <img src="assets/banner-v2.webp" alt="Augmented Monkeys Studios — Same monkeys. Better tools." width="320" />
+</p>
 
 <h1 align="center">Augmented Monkeys Studios</h1>
 
