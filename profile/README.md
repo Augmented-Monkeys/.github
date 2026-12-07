@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Augmented-Monkeys/.github/main/profile/assets/banner.svg" alt="Augmented Monkeys Studios — Same monkeys. Better tools." width="100%" />
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/Augmented-Monkeys/.github/main/profile/assets/mascot-illustrated.webp" alt="Augmented Monkeys illustrated mascot" width="160" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Augmented-Monkeys/.github/main/profile/assets/logo.svg" alt="Augmented Monkeys Studios" width="420" /></p>
 
 <h1 align="center">Augmented Monkeys Studios</h1>
 
@@ -34,9 +33,5 @@ We are not defined by the tools we use, but by what we build with them.
 ## Explore
 
 Our public work will appear in the [organization repositories](https://github.com/orgs/Augmented-Monkeys/repositories).
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Augmented-Monkeys/.github/main/profile/assets/mascot.svg" width="140" alt="The Augmented Monkeys mascot" />
-</p>
 
 <p align="center"><strong>Built by humans. Enhanced by machines.</strong></p>
